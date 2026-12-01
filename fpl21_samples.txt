@@ -1,0 +1,41 @@
+Sample 1: With missing values (NA)
+input
+4
+Science 80
+Science NA
+Math 90
+Math 70
+
+output
+Missing values filled: 1
+Math: 80.00
+Science: 80.00
+
+Sample 2: Multiple missing values across categories
+input
+5
+B 10
+A 20
+A NA
+B 30
+B NA
+
+output
+Missing values filled: 2
+A: 20.00
+B: 20.00
+
+
+
+Sample 3: No missing values
+input
+3
+Alpha 50
+Beta 75
+Alpha 70
+
+output
+Missing values filled: 0
+Alpha: 60.00
+Beta: 75.00
+

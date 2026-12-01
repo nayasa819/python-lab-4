@@ -1,0 +1,36 @@
+Sample 1: Eligible students
+input
+3
+Aarav 85 90
+Riya 72 80
+Kabir 55 95
+
+output
+Aarav 85 90
+Riya 72 80
+Total Eligible: 2
+
+
+Sample 2: No eligible students
+input
+2
+Meera 58 85
+Dev 78 70
+
+output
+No Eligible Students
+
+
+Sample 3: Tied marks
+input
+4
+Zoya 88 82
+Ananya 88 91
+Rohan 75 75
+Vikram 90 65
+
+output
+Ananya 88 91
+Zoya 88 82
+Rohan 75 75
+Total Eligible: 3
